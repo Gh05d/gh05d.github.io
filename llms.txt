@@ -1,0 +1,52 @@
+# Pascal Clanget — Senior Fullstack Engineer · AI & Automation
+
+> Machine-readable résumé. Human versions: https://gh05d.github.io/ (German),
+> https://gh05d.github.io/en.html (English). PDFs: /cv-de.pdf, /cv-en.pdf.
+> Contact: pascla@mailbox.org · GitHub: https://github.com/Gh05d ·
+> LinkedIn: https://www.linkedin.com/in/pascal-clanget ·
+> Stack Overflow: https://stackoverflow.com/users/7490871/gh05d
+
+Senior fullstack engineer, 9+ years (web + mobile), 2.5 years team lead, startup
+co-founder (EXIST grant). Past two years: intensive AI-engineering training applied in
+own projects — multi-agent workflows, LLM pipelines running 24/7, self-hosted
+infrastructure. Returning to Germany December 2026; available from January 2027,
+Germany-wide or remote. Languages: German (native), English (business fluent).
+
+## Experience
+
+- **Independent Software Engineer** (Aug 2025 – present, remote): freelance real-estate
+  site (Next.js 15, 6 locales); self-hosted n8n AI content pipeline (trend discovery →
+  LLM article generation → automated publishing); real-time financial market data
+  pipelines (Rust/TypeScript, 24/7, LLM fallback chains); certified blockchain bootcamp
+  (Metana, Jan–May 2025).
+- **Senior Software Application Engineer — FOSH** (Aug 2024 – Jul 2025): React Native +
+  Expo cross-platform app; MongoDB Realm/Atlas data architecture.
+- **Senior Software Engineer / Team Lead — NEOCOSMO GmbH** (Oct 2021 – Jul 2024, lead
+  from Mar 2022): led multidisciplinary team; concept-to-launch ownership; DevOps/CI-CD;
+  6 published iOS/Android apps.
+- **Co-Founder & Full-Stack Developer — VIPFY** (Jan 2017 – May 2021): SaaS startup
+  (cloud-software management for SMBs), EXIST grant 2018/19; React, Apollo GraphQL,
+  Next.js, Svelte, Node.js/PostgreSQL; team of up to 16; open-sourced at the end.
+- **IT Fulfillment — Key-Systems GmbH** (Mar 2011 – Dec 2016): international domain
+  registrar; domain lifecycle, DNS, ICANN compliance, B2B support.
+
+## Open Source & Projects
+
+- AI content pipeline (n8n): https://github.com/Gh05d/n8n-content-pipeline — live
+  output: https://gh05d.github.io/travel-blog/
+- Pathfinder: WotR mods (C#, HarmonyLib, IL reverse engineering, CI/CD to Nexus),
+  ~6,000 downloads / ~31,000 views: https://github.com/Gh05d/wrath-tactics
+- rtk fork (Rust CLI, supply-chain review workflow): https://github.com/Gh05d/rtk
+
+## Skills
+
+TypeScript/JavaScript (expert), C#, Rust, Python, SQL, Solidity · React, Next.js,
+React Native/Expo, Svelte · Node.js/Bun, GraphQL (Apollo), REST, PostgreSQL, MongoDB,
+Redis · Agent orchestration, LLM pipelines in production, prompt/context engineering,
+n8n, LLM ops · Docker, GitHub Actions, Fastlane, Detox, Linux (bare metal), Git
+
+## Education
+
+B.Sc. Business Informatics, FernUniversität in Hagen (2015–2017; final grade 2.4
+"good", thesis 1.3 "very good", German scale) · Metana Blockchain Development
+certificate (2025) · Vocational training as wholesale merchant (2003–2006)
